@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 415" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+  <title>Channel B duplicates channel A, channel C is unique</title>
+  <rect width="1000" height="415" rx="18" fill="#f8fafc"/>
+  <text x="30" y="100" font-size="20" fill="#2563eb" text-anchor="start" font-weight="700">channel A</text>
+  <rect x="180" y="108" width="48" height="27" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="242" y="67.5" width="48" height="67.5" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="304" y="94.5" width="48" height="40.5" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="366" y="54" width="48" height="81" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="428" y="117" width="48" height="18" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="490" y="81" width="48" height="54" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <line x1="170" y1="135" x2="550" y2="135" stroke="#cbd5e1" stroke-width="2" opacity="1"/>
+  <text x="600" y="90" font-size="22" fill="#2563eb" text-anchor="start" font-weight="700">keep</text>
+  <text x="600" y="119" font-size="17" fill="#64748b" text-anchor="start" font-weight="400">takes over the work of B</text>
+  <text x="30" y="215" font-size="20" fill="#dc2626" text-anchor="start" font-weight="700">channel B</text>
+  <rect x="180" y="223" width="48" height="27" rx="4" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <rect x="242" y="182.5" width="48" height="67.5" rx="4" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <rect x="304" y="209.5" width="48" height="40.5" rx="4" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <rect x="366" y="169" width="48" height="81" rx="4" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <rect x="428" y="232" width="48" height="18" rx="4" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <rect x="490" y="196" width="48" height="54" rx="4" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <line x1="170" y1="250" x2="550" y2="250" stroke="#cbd5e1" stroke-width="2" opacity="1"/>
+  <text x="600" y="205" font-size="22" fill="#dc2626" text-anchor="start" font-weight="700">remove</text>
+  <text x="600" y="234" font-size="17" fill="#64748b" text-anchor="start" font-weight="400">reacts the same as A</text>
+  <text x="30" y="330" font-size="20" fill="#2563eb" text-anchor="start" font-weight="700">channel C</text>
+  <rect x="180" y="288.5" width="48" height="76.5" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="242" y="347" width="48" height="18" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="304" y="306.5" width="48" height="58.5" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="366" y="333.5" width="48" height="31.5" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="428" y="279.5" width="48" height="85.5" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="490" y="342.5" width="48" height="22.5" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <line x1="170" y1="365" x2="550" y2="365" stroke="#cbd5e1" stroke-width="2" opacity="1"/>
+  <text x="600" y="320" font-size="22" fill="#2563eb" text-anchor="start" font-weight="700">keep</text>
+  <text x="600" y="349" font-size="17" fill="#64748b" text-anchor="start" font-weight="400">no other channel can replace it</text>
+  <text x="360" y="392" font-size="16" fill="#64748b" text-anchor="middle" font-weight="400">reaction to six different tokens</text>
+</svg>

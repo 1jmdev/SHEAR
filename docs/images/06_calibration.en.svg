@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 625" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+  <title>Prompts from eight areas decide which channels are removed</title>
+  <rect width="1000" height="625" rx="18" fill="#f8fafc"/>
+  <text x="30" y="45" font-size="19" fill="#1e293b" text-anchor="start" font-weight="700">Prompts from 8 areas</text>
+  <text x="392" y="45" font-size="16" fill="#64748b" text-anchor="middle" font-weight="400">share</text>
+  <text x="705" y="45" font-size="19" fill="#1e293b" text-anchor="middle" font-weight="700">How much is each channel needed?</text>
+  <text x="488" y="78" font-size="16" fill="#64748b" text-anchor="middle" font-weight="400">1</text>
+  <text x="550" y="78" font-size="16" fill="#64748b" text-anchor="middle" font-weight="400">2</text>
+  <text x="612" y="78" font-size="16" fill="#64748b" text-anchor="middle" font-weight="400">3</text>
+  <text x="674" y="78" font-size="16" fill="#64748b" text-anchor="middle" font-weight="400">4</text>
+  <text x="736" y="78" font-size="16" fill="#64748b" text-anchor="middle" font-weight="400">5</text>
+  <text x="798" y="78" font-size="16" fill="#64748b" text-anchor="middle" font-weight="400">6</text>
+  <text x="860" y="78" font-size="16" fill="#64748b" text-anchor="middle" font-weight="400">7</text>
+  <text x="922" y="78" font-size="16" fill="#64748b" text-anchor="middle" font-weight="400">8</text>
+  <rect x="25" y="90" width="335" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="38" y="116" font-size="16" fill="#1e293b" text-anchor="start" font-weight="700">General text</text>
+  <text x="350" y="115" font-size="13" fill="#64748b" text-anchor="end" font-weight="400">“The river flows through…”</text>
+  <text x="392" y="116" font-size="16" fill="#1e293b" text-anchor="middle" font-weight="400">40 %</text>
+  <line x1="420" y1="110" x2="441" y2="110" stroke="#94a3b8" stroke-width="3" opacity="1"/>
+  <path d="M 439 102 L 450 110 L 439 118 Z" fill="#94a3b8"/>
+  <rect x="460" y="90" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.81"/>
+  <rect x="522" y="90" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.39"/>
+  <rect x="584" y="90" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.15"/>
+  <rect x="646" y="90" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.72"/>
+  <rect x="708" y="90" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.58"/>
+  <rect x="770" y="90" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.17"/>
+  <rect x="832" y="90" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.62"/>
+  <rect x="894" y="90" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.48"/>
+  <rect x="25" y="136" width="335" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="38" y="162" font-size="16" fill="#1e293b" text-anchor="start" font-weight="700">Reasoning</text>
+  <text x="350" y="161" font-size="13" fill="#64748b" text-anchor="end" font-weight="400">“Anna has 3 apples…”</text>
+  <text x="392" y="162" font-size="16" fill="#1e293b" text-anchor="middle" font-weight="400">6 %</text>
+  <line x1="420" y1="156" x2="441" y2="156" stroke="#94a3b8" stroke-width="3" opacity="1"/>
+  <path d="M 439 148 L 450 156 L 439 164 Z" fill="#94a3b8"/>
+  <rect x="460" y="136" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.44"/>
+  <rect x="522" y="136" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.86"/>
+  <rect x="584" y="136" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.17"/>
+  <rect x="646" y="136" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.34"/>
+  <rect x="708" y="136" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.62"/>
+  <rect x="770" y="136" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.25"/>
+  <rect x="832" y="136" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.77"/>
+  <rect x="894" y="136" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.39"/>
+  <rect x="25" y="182" width="335" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="38" y="208" font-size="16" fill="#1e293b" text-anchor="start" font-weight="700">Mathematics</text>
+  <text x="350" y="207" font-size="13" fill="#64748b" text-anchor="end" font-weight="400">“Solve x² − 4 = 0”</text>
+  <text x="392" y="208" font-size="16" fill="#1e293b" text-anchor="middle" font-weight="400">6 %</text>
+  <line x1="420" y1="202" x2="441" y2="202" stroke="#94a3b8" stroke-width="3" opacity="1"/>
+  <path d="M 439 194 L 450 202 L 439 210 Z" fill="#94a3b8"/>
+  <rect x="460" y="182" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.25"/>
+  <rect x="522" y="182" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.95"/>
+  <rect x="584" y="182" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.14"/>
+  <rect x="646" y="182" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.30"/>
+  <rect x="708" y="182" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.48"/>
+  <rect x="770" y="182" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.15"/>
+  <rect x="832" y="182" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.86"/>
+  <rect x="894" y="182" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.34"/>
+  <rect x="25" y="228" width="335" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="38" y="254" font-size="16" fill="#1e293b" text-anchor="start" font-weight="700">Code</text>
+  <text x="350" y="253" font-size="13" fill="#64748b" text-anchor="end" font-weight="400">“Write a function that…”</text>
+  <text x="392" y="254" font-size="16" fill="#1e293b" text-anchor="middle" font-weight="400">6 %</text>
+  <line x1="420" y1="248" x2="441" y2="248" stroke="#94a3b8" stroke-width="3" opacity="1"/>
+  <path d="M 439 240 L 450 248 L 439 256 Z" fill="#94a3b8"/>
+  <rect x="460" y="228" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.20"/>
+  <rect x="522" y="228" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.62"/>
+  <rect x="584" y="228" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.15"/>
+  <rect x="646" y="228" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.91"/>
+  <rect x="708" y="228" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.39"/>
+  <rect x="770" y="228" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.67"/>
+  <rect x="832" y="228" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.44"/>
+  <rect x="894" y="228" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.30"/>
+  <rect x="25" y="274" width="335" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="38" y="300" font-size="16" fill="#1e293b" text-anchor="start" font-weight="700">Science</text>
+  <text x="350" y="299" font-size="13" fill="#64748b" text-anchor="end" font-weight="400">“What do plants absorb?”</text>
+  <text x="392" y="300" font-size="16" fill="#1e293b" text-anchor="middle" font-weight="400">6 %</text>
+  <line x1="420" y1="294" x2="441" y2="294" stroke="#94a3b8" stroke-width="3" opacity="1"/>
+  <path d="M 439 286 L 450 294 L 439 302 Z" fill="#94a3b8"/>
+  <rect x="460" y="274" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.62"/>
+  <rect x="522" y="274" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.48"/>
+  <rect x="584" y="274" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.25"/>
+  <rect x="646" y="274" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.53"/>
+  <rect x="708" y="274" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.72"/>
+  <rect x="770" y="274" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.20"/>
+  <rect x="832" y="274" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.39"/>
+  <rect x="894" y="274" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.58"/>
+  <rect x="25" y="320" width="335" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="38" y="346" font-size="16" fill="#1e293b" text-anchor="start" font-weight="700">Dialogue</text>
+  <text x="350" y="345" font-size="13" fill="#64748b" text-anchor="end" font-weight="400">“Hi, can you help me…”</text>
+  <text x="392" y="346" font-size="16" fill="#1e293b" text-anchor="middle" font-weight="400">6 %</text>
+  <line x1="420" y1="340" x2="441" y2="340" stroke="#94a3b8" stroke-width="3" opacity="1"/>
+  <path d="M 439 332 L 450 340 L 439 348 Z" fill="#94a3b8"/>
+  <rect x="460" y="320" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.77"/>
+  <rect x="522" y="320" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.25"/>
+  <rect x="584" y="320" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.20"/>
+  <rect x="646" y="320" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.48"/>
+  <rect x="708" y="320" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.62"/>
+  <rect x="770" y="320" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.14"/>
+  <rect x="832" y="320" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.34"/>
+  <rect x="894" y="320" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.53"/>
+  <rect x="25" y="366" width="335" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="38" y="392" font-size="16" fill="#1e293b" text-anchor="start" font-weight="700">Multilingual</text>
+  <text x="350" y="391" font-size="13" fill="#64748b" text-anchor="end" font-weight="400">“Wo ist der Bahnhof?”</text>
+  <text x="392" y="392" font-size="16" fill="#1e293b" text-anchor="middle" font-weight="400">15 %</text>
+  <line x1="420" y1="386" x2="441" y2="386" stroke="#94a3b8" stroke-width="3" opacity="1"/>
+  <path d="M 439 378 L 450 386 L 439 394 Z" fill="#94a3b8"/>
+  <rect x="460" y="366" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.48"/>
+  <rect x="522" y="366" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.20"/>
+  <rect x="584" y="366" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.30"/>
+  <rect x="646" y="366" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.39"/>
+  <rect x="708" y="366" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.81"/>
+  <rect x="770" y="366" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.15"/>
+  <rect x="832" y="366" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.44"/>
+  <rect x="894" y="366" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.91"/>
+  <rect x="25" y="412" width="335" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="38" y="438" font-size="16" fill="#1e293b" text-anchor="start" font-weight="700">Knowledge</text>
+  <text x="350" y="437" font-size="13" fill="#64748b" text-anchor="end" font-weight="400">“A, B, C or D?”</text>
+  <text x="392" y="438" font-size="16" fill="#1e293b" text-anchor="middle" font-weight="400">15 %</text>
+  <line x1="420" y1="432" x2="441" y2="432" stroke="#94a3b8" stroke-width="3" opacity="1"/>
+  <path d="M 439 424 L 450 432 L 439 440 Z" fill="#94a3b8"/>
+  <rect x="460" y="412" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.67"/>
+  <rect x="522" y="412" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.58"/>
+  <rect x="584" y="412" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.17"/>
+  <rect x="646" y="412" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.44"/>
+  <rect x="708" y="412" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.53"/>
+  <rect x="770" y="412" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.23"/>
+  <rect x="832" y="412" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.72"/>
+  <rect x="894" y="412" width="56" height="40" rx="6" fill="#2563eb" fill-opacity="0.39"/>
+  <line x1="25" y1="470" x2="950" y2="470" stroke="#cbd5e1" stroke-width="2" opacity="1"/>
+  <text x="30" y="512" font-size="19" fill="#1e293b" text-anchor="start" font-weight="700">Combined importance</text>
+  <rect x="460" y="513.9" width="56" height="61.1" rx="5" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="488" y="506.9" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="700">61</text>
+  <text x="488" y="600" font-size="14" fill="#64748b" text-anchor="middle" font-weight="400">keep</text>
+  <rect x="522" y="532.2" width="56" height="42.8" rx="5" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="550" y="525.2" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="700">43</text>
+  <text x="550" y="600" font-size="14" fill="#64748b" text-anchor="middle" font-weight="400">keep</text>
+  <rect x="584" y="561.55" width="56" height="13.45" rx="5" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <text x="612" y="554.55" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="700">13</text>
+  <text x="612" y="600" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="700">remove</text>
+  <rect x="646" y="521.35" width="56" height="53.65" rx="5" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="674" y="514.35" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="700">54</text>
+  <text x="674" y="600" font-size="14" fill="#64748b" text-anchor="middle" font-weight="400">keep</text>
+  <rect x="708" y="517.3" width="56" height="57.7" rx="5" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="736" y="510.3" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="700">58</text>
+  <text x="736" y="600" font-size="14" fill="#64748b" text-anchor="middle" font-weight="400">keep</text>
+  <rect x="770" y="558.92" width="56" height="16.08" rx="5" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <text x="798" y="551.92" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="700">16</text>
+  <text x="798" y="600" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="700">remove</text>
+  <rect x="832" y="518.6" width="56" height="56.4" rx="5" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="860" y="511.6" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="700">56</text>
+  <text x="860" y="600" font-size="14" fill="#64748b" text-anchor="middle" font-weight="400">keep</text>
+  <rect x="894" y="526.55" width="56" height="48.45" rx="5" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="922" y="519.55" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="700">48</text>
+  <text x="922" y="600" font-size="14" fill="#64748b" text-anchor="middle" font-weight="400">keep</text>
+  <text x="30" y="540" font-size="16" fill="#dc2626" text-anchor="start" font-weight="400">lowest channels are removed</text>
+  <text x="30" y="598" font-size="13" fill="#64748b" text-anchor="start" font-weight="400">numbers are illustrative</text>
+</svg>

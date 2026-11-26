@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 555" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+  <title>Matrix routeru vynásobený vektorem tokenu dá skóre každého experta</title>
+  <rect width="1000" height="555" rx="18" fill="#f8fafc"/>
+  <text x="310" y="40" font-size="20" fill="#7c3aed" text-anchor="middle" font-weight="700">matrix routeru</text>
+  <text x="310" y="66" font-size="17" fill="#64748b" text-anchor="middle" font-weight="400">256 × 2048</text>
+  <text x="596" y="40" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="700">vektor „kočka“</text>
+  <text x="596" y="66" font-size="17" fill="#64748b" text-anchor="middle" font-weight="400">2048 × 1</text>
+  <text x="815" y="40" font-size="20" fill="#059669" text-anchor="middle" font-weight="700">skóre expertů</text>
+  <text x="815" y="66" font-size="17" fill="#64748b" text-anchor="middle" font-weight="400">256 × 1</text>
+  <text x="25" y="116" font-size="17" fill="#64748b" text-anchor="start" font-weight="400">Expert 1</text>
+  <rect x="136" y="90" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="180" y="90" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="224" y="90" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="268" y="90" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="312" y="90" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="356" y="90" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="400" y="90" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="444" y="90" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="576" y="90" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="710" y="102" width="16" height="16" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <rect x="730" y="102" width="16" height="16" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <rect x="750" y="102" width="16" height="16" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <rect x="770" y="102" width="16" height="16" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <rect x="790" y="102" width="16" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="810" y="102" width="16" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="830" y="102" width="16" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="850" y="102" width="16" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <text x="880" y="116" font-size="16" fill="#94a3b8" text-anchor="start" font-weight="400">nespustí se</text>
+  <text x="25" y="162" font-size="17" fill="#2563eb" text-anchor="start" font-weight="700">Expert 2</text>
+  <rect x="131" y="133" width="358" height="46" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <rect x="136" y="136" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="180" y="136" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="224" y="136" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="268" y="136" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="312" y="136" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="356" y="136" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="400" y="136" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="444" y="136" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="576" y="136" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="710" y="148" width="16" height="16" rx="4" fill="#059669" stroke="none" stroke-width="0"/>
+  <rect x="730" y="148" width="16" height="16" rx="4" fill="#059669" stroke="none" stroke-width="0"/>
+  <rect x="750" y="148" width="16" height="16" rx="4" fill="#059669" stroke="none" stroke-width="0"/>
+  <rect x="770" y="148" width="16" height="16" rx="4" fill="#059669" stroke="none" stroke-width="0"/>
+  <rect x="790" y="148" width="16" height="16" rx="4" fill="#059669" stroke="none" stroke-width="0"/>
+  <rect x="810" y="148" width="16" height="16" rx="4" fill="#059669" stroke="none" stroke-width="0"/>
+  <rect x="830" y="148" width="16" height="16" rx="4" fill="#059669" stroke="none" stroke-width="0"/>
+  <rect x="850" y="148" width="16" height="16" rx="4" fill="#059669" stroke="none" stroke-width="0"/>
+  <text x="880" y="162" font-size="16" fill="#059669" text-anchor="start" font-weight="700">spustí se</text>
+  <text x="25" y="208" font-size="17" fill="#64748b" text-anchor="start" font-weight="400">Expert 3</text>
+  <rect x="136" y="182" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="180" y="182" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="224" y="182" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="268" y="182" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="312" y="182" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="356" y="182" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="400" y="182" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="444" y="182" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="576" y="182" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="710" y="194" width="16" height="16" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <rect x="730" y="194" width="16" height="16" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <rect x="750" y="194" width="16" height="16" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <rect x="770" y="194" width="16" height="16" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <rect x="790" y="194" width="16" height="16" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <rect x="810" y="194" width="16" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="830" y="194" width="16" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="850" y="194" width="16" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <text x="880" y="208" font-size="16" fill="#94a3b8" text-anchor="start" font-weight="400">nespustí se</text>
+  <text x="25" y="254" font-size="17" fill="#2563eb" text-anchor="start" font-weight="700">Expert 4</text>
+  <rect x="131" y="225" width="358" height="46" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <rect x="136" y="228" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="180" y="228" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="224" y="228" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="268" y="228" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="312" y="228" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="356" y="228" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="400" y="228" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="444" y="228" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="576" y="228" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="710" y="240" width="16" height="16" rx="4" fill="#059669" stroke="none" stroke-width="0"/>
+  <rect x="730" y="240" width="16" height="16" rx="4" fill="#059669" stroke="none" stroke-width="0"/>
+  <rect x="750" y="240" width="16" height="16" rx="4" fill="#059669" stroke="none" stroke-width="0"/>
+  <rect x="770" y="240" width="16" height="16" rx="4" fill="#059669" stroke="none" stroke-width="0"/>
+  <rect x="790" y="240" width="16" height="16" rx="4" fill="#059669" stroke="none" stroke-width="0"/>
+  <rect x="810" y="240" width="16" height="16" rx="4" fill="#059669" stroke="none" stroke-width="0"/>
+  <rect x="830" y="240" width="16" height="16" rx="4" fill="#059669" stroke="none" stroke-width="0"/>
+  <rect x="850" y="240" width="16" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <text x="880" y="254" font-size="16" fill="#059669" text-anchor="start" font-weight="700">spustí se</text>
+  <text x="25" y="300" font-size="17" fill="#64748b" text-anchor="start" font-weight="400">Expert 5</text>
+  <rect x="136" y="274" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="180" y="274" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="224" y="274" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="268" y="274" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="312" y="274" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="356" y="274" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="400" y="274" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="444" y="274" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="576" y="274" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="710" y="286" width="16" height="16" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <rect x="730" y="286" width="16" height="16" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <rect x="750" y="286" width="16" height="16" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <rect x="770" y="286" width="16" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="790" y="286" width="16" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="810" y="286" width="16" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="830" y="286" width="16" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="850" y="286" width="16" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <text x="880" y="300" font-size="16" fill="#94a3b8" text-anchor="start" font-weight="400">nespustí se</text>
+  <text x="25" y="346" font-size="17" fill="#64748b" text-anchor="start" font-weight="400">Expert 6</text>
+  <rect x="136" y="320" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="180" y="320" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="224" y="320" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="268" y="320" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="312" y="320" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="356" y="320" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="400" y="320" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="444" y="320" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="576" y="320" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="710" y="332" width="16" height="16" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <rect x="730" y="332" width="16" height="16" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <rect x="750" y="332" width="16" height="16" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <rect x="770" y="332" width="16" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="790" y="332" width="16" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="810" y="332" width="16" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="830" y="332" width="16" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="850" y="332" width="16" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <text x="880" y="346" font-size="16" fill="#94a3b8" text-anchor="start" font-weight="400">nespustí se</text>
+  <text x="25" y="392" font-size="17" fill="#2563eb" text-anchor="start" font-weight="700">Expert 7</text>
+  <rect x="131" y="363" width="358" height="46" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <rect x="136" y="366" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="180" y="366" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="224" y="366" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="268" y="366" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="312" y="366" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="356" y="366" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="400" y="366" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="444" y="366" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="576" y="366" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="710" y="378" width="16" height="16" rx="4" fill="#059669" stroke="none" stroke-width="0"/>
+  <rect x="730" y="378" width="16" height="16" rx="4" fill="#059669" stroke="none" stroke-width="0"/>
+  <rect x="750" y="378" width="16" height="16" rx="4" fill="#059669" stroke="none" stroke-width="0"/>
+  <rect x="770" y="378" width="16" height="16" rx="4" fill="#059669" stroke="none" stroke-width="0"/>
+  <rect x="790" y="378" width="16" height="16" rx="4" fill="#059669" stroke="none" stroke-width="0"/>
+  <rect x="810" y="378" width="16" height="16" rx="4" fill="#059669" stroke="none" stroke-width="0"/>
+  <rect x="830" y="378" width="16" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="850" y="378" width="16" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <text x="880" y="392" font-size="16" fill="#059669" text-anchor="start" font-weight="700">spustí se</text>
+  <text x="25" y="438" font-size="17" fill="#64748b" text-anchor="start" font-weight="400">Expert 8</text>
+  <rect x="136" y="412" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="180" y="412" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="224" y="412" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="268" y="412" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="312" y="412" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="356" y="412" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="400" y="412" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="444" y="412" width="40" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <rect x="576" y="412" width="40" height="40" rx="6" fill="#fbbf24" stroke="none" stroke-width="0"/>
+  <rect x="710" y="424" width="16" height="16" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <rect x="730" y="424" width="16" height="16" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <rect x="750" y="424" width="16" height="16" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <rect x="770" y="424" width="16" height="16" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <rect x="790" y="424" width="16" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="810" y="424" width="16" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="830" y="424" width="16" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="850" y="424" width="16" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <text x="880" y="438" font-size="16" fill="#94a3b8" text-anchor="start" font-weight="400">nespustí se</text>
+  <text x="530" y="285" font-size="40" fill="#1e293b" text-anchor="middle" font-weight="700">×</text>
+  <text x="660" y="285" font-size="40" fill="#1e293b" text-anchor="middle" font-weight="700">=</text>
+  <text x="500" y="500" font-size="18" fill="#7c3aed" text-anchor="middle" font-weight="700">1 řádek = 1 expert = 2048 parametrů</text>
+  <text x="500" y="530" font-size="16" fill="#64748b" text-anchor="middle" font-weight="400">Obrázek ukazuje jen 8 z 256 expertů a 8 z 2048 čísel. Barva = kladné nebo záporné.</text>
+</svg>

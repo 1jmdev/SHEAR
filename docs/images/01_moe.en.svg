@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 550" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+  <title>The router scores every expert, the best ones and the shared expert produce the output</title>
+  <rect width="1000" height="550" rx="18" fill="#f8fafc"/>
+  <rect x="30" y="250" width="130" height="70" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="95" y="280" font-size="16" fill="#64748b" text-anchor="middle" font-weight="400">last token</text>
+  <text x="95" y="305" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="700">“cat”</text>
+  <text x="30" y="70" font-size="15" fill="#64748b" text-anchor="start" font-weight="400">text so far</text>
+  <rect x="30" y="82" width="55" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="57.5" y="108" font-size="16" fill="#64748b" text-anchor="middle" font-weight="400">There</text>
+  <rect x="93" y="82" width="75" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="130.5" y="108" font-size="16" fill="#64748b" text-anchor="middle" font-weight="400">sits</text>
+  <rect x="176" y="82" width="65" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="208.5" y="108" font-size="16" fill="#64748b" text-anchor="middle" font-weight="400">a</text>
+  <rect x="249" y="82" width="75" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="286" y="108" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="700">cat</text>
+  <text x="345" y="110" font-size="24" fill="#059669" text-anchor="middle" font-weight="700">?</text>
+  <path d="M 286 122 C 190.5 122 190.5 248 95 248" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <text x="917" y="350" font-size="15" fill="#64748b" text-anchor="middle" font-weight="400">after all layers:</text>
+  <text x="917" y="374" font-size="16" fill="#059669" text-anchor="middle" font-weight="700">guess of the</text>
+  <text x="917" y="396" font-size="16" fill="#059669" text-anchor="middle" font-weight="700">next token “?”</text>
+  <rect x="220" y="235" width="130" height="100" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="285" y="278" font-size="21" fill="#7c3aed" text-anchor="middle" font-weight="700">Router</text>
+  <text x="285" y="306" font-size="15" fill="#64748b" text-anchor="middle" font-weight="400">scores experts</text>
+  <line x1="160" y1="285" x2="209" y2="285" stroke="#64748b" stroke-width="3" opacity="1"/>
+  <path d="M 207 277 L 218 285 L 207 293 Z" fill="#64748b"/>
+  <text x="474" y="35" font-size="15" fill="#64748b" text-anchor="middle" font-weight="400">score</text>
+  <text x="610" y="35" font-size="15" fill="#64748b" text-anchor="middle" font-weight="400">routed experts</text>
+  <path d="M 350 285 C 387.5 285 387.5 70 425 70" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="430" y="60" width="62" height="20" rx="5" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="430" y="60" width="4.97208" height="20" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <text x="500" y="76" font-size="15" fill="#64748b" text-anchor="start" font-weight="400">4 %</text>
+  <rect x="545" y="50" width="130" height="40" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="610" y="76" font-size="17" fill="#94a3b8" text-anchor="middle" font-weight="400">Expert 1</text>
+  <path d="M 350 285 C 387.5 285 387.5 121 425 121" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <rect x="430" y="111" width="62" height="20" rx="5" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="430" y="111" width="60.5723" height="20" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="500" y="127" font-size="15" fill="#2563eb" text-anchor="start" font-weight="700">45 %</text>
+  <rect x="545" y="101" width="130" height="40" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="610" y="127" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="700">Expert 2</text>
+  <path d="M 675 121 C 725.5 121 725.5 285 776 285" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <path d="M 350 285 C 387.5 285 387.5 172 425 172" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="430" y="162" width="62" height="20" rx="5" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="430" y="162" width="8.19757" height="20" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <text x="500" y="178" font-size="15" fill="#64748b" text-anchor="start" font-weight="400">6 %</text>
+  <rect x="545" y="152" width="130" height="40" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="610" y="178" font-size="17" fill="#94a3b8" text-anchor="middle" font-weight="400">Expert 3</text>
+  <path d="M 350 285 C 387.5 285 387.5 223 425 223" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <rect x="430" y="213" width="62" height="20" rx="5" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="430" y="213" width="36.739" height="20" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="500" y="229" font-size="15" fill="#2563eb" text-anchor="start" font-weight="700">27 %</text>
+  <rect x="545" y="203" width="130" height="40" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="610" y="229" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="700">Expert 4</text>
+  <path d="M 675 223 C 725.5 223 725.5 285 776 285" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <path d="M 350 285 C 387.5 285 387.5 274 425 274" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="430" y="264" width="62" height="20" rx="5" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="430" y="264" width="3.01572" height="20" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <text x="500" y="280" font-size="15" fill="#64748b" text-anchor="start" font-weight="400">2 %</text>
+  <rect x="545" y="254" width="130" height="40" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="610" y="280" font-size="17" fill="#94a3b8" text-anchor="middle" font-weight="400">Expert 5</text>
+  <path d="M 350 285 C 387.5 285 387.5 325 425 325" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="430" y="315" width="62" height="20" rx="5" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="430" y="315" width="3.01572" height="20" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <text x="500" y="331" font-size="15" fill="#64748b" text-anchor="start" font-weight="400">2 %</text>
+  <rect x="545" y="305" width="130" height="40" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="610" y="331" font-size="17" fill="#94a3b8" text-anchor="middle" font-weight="400">Expert 6</text>
+  <path d="M 350 285 C 387.5 285 387.5 376 425 376" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <rect x="430" y="366" width="62" height="20" rx="5" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="430" y="366" width="13.5155" height="20" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="500" y="382" font-size="15" fill="#2563eb" text-anchor="start" font-weight="700">10 %</text>
+  <rect x="545" y="356" width="130" height="40" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="610" y="382" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="700">Expert 7</text>
+  <path d="M 675 376 C 725.5 376 725.5 285 776 285" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <path d="M 350 285 C 387.5 285 387.5 427 425 427" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="430" y="417" width="62" height="20" rx="5" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="430" y="417" width="4.97208" height="20" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <text x="500" y="433" font-size="15" fill="#64748b" text-anchor="start" font-weight="400">4 %</text>
+  <rect x="545" y="407" width="130" height="40" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="610" y="433" font-size="17" fill="#94a3b8" text-anchor="middle" font-weight="400">Expert 8</text>
+  <rect x="430" y="475" width="245" height="48" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+  <text x="552" y="505" font-size="17" fill="#d97706" text-anchor="middle" font-weight="700">Shared expert (always on)</text>
+  <path d="M 95 320 C 95 485 130 499 260 499 L 430 499" fill="none" stroke="#d97706" stroke-width="3"/>
+  <path d="M 675 499 C 725.5 499 725.5 285 776 285" fill="none" stroke="#d97706" stroke-width="3"/>
+  <circle cx="800" cy="285" r="24" fill="#ffffff" stroke="#1e293b" stroke-width="2.5"/>
+  <text x="800" y="295" font-size="30" fill="#1e293b" text-anchor="middle" font-weight="700">+</text>
+  <line x1="824" y1="285" x2="849" y2="285" stroke="#64748b" stroke-width="3" opacity="1"/>
+  <path d="M 847 277 L 858 285 L 847 293 Z" fill="#64748b"/>
+  <rect x="860" y="250" width="115" height="70" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="917" y="292" font-size="19" fill="#059669" text-anchor="middle" font-weight="700">output</text>
+</svg>
